@@ -1,0 +1,92 @@
+export const questions = [
+  {
+    id: 1,
+    text: 'In a relation R, an attribute B of R is fully functionally dependent on an attribute or set of attributes A of R if B is functionally dependent on A but not functionally dependent on any proper subset of A. Consider a relation S in which every non-prime attribute is fully functionally dependent on every prime attribute. What is necessarily true for S?',
+    options: ['S is in 2NF.', 'S is not in 2NF.', 'S is in 2NF but not in 3NF.', 'None of the above.'],
+    correctAnswer: 0,
+  },
+  {
+    id: 2,
+    text: 'Which SQL command removes all rows from a table while retaining its structure?',
+    options: ['DROP', 'DELETE DATABASE', 'TRUNCATE', 'ALTER'],
+    correctAnswer: 2,
+  },
+  {
+    id: 3,
+    text: 'Which data structure follows the Last In, First Out (LIFO) principle?',
+    options: ['Queue', 'Stack', 'Linked list', 'Tree'],
+    correctAnswer: 1,
+  },
+  {
+    id: 4,
+    text: 'Which of the following is not a Java primitive data type?',
+    options: ['int', 'boolean', 'String', 'char'],
+    correctAnswer: 2,
+  },
+  {
+    id: 5,
+    text: 'What does the time complexity O(log n) commonly describe?',
+    options: ['Linear search', 'Binary search on sorted data', 'Bubble sort', 'Traversing an array'],
+    correctAnswer: 1,
+  },
+  {
+    id: 6,
+    text: 'Which normal form primarily removes transitive dependencies?',
+    options: ['1NF', '2NF', '3NF', '4NF'],
+    correctAnswer: 2,
+  },
+  {
+    id: 7,
+    text: 'Which protocol is primarily used to securely transfer web pages?',
+    options: ['HTTP', 'FTP', 'HTTPS', 'SMTP'],
+    correctAnswer: 2,
+  },
+  {
+    id: 8,
+    text: 'In Java, which keyword prevents a method from being overridden?',
+    options: ['static', 'final', 'volatile', 'transient'],
+    correctAnswer: 1,
+  },
+  {
+    id: 9,
+    text: 'Which join returns only rows that have matching values in both tables?',
+    options: ['LEFT JOIN', 'RIGHT JOIN', 'FULL OUTER JOIN', 'INNER JOIN'],
+    correctAnswer: 3,
+  },
+  {
+    id: 10,
+    text: 'Which OS concept allows multiple processes to make progress during overlapping time periods?',
+    options: ['Fragmentation', 'Concurrency', 'Spooling', 'Paging'],
+    correctAnswer: 1,
+  },
+  {
+    id: 11,
+    text: 'What is the default value of an instance variable of type boolean in Java?',
+    options: ['true', 'false', '0', 'null'],
+    correctAnswer: 1,
+  },
+  {
+    id: 12,
+    text: 'Which key uniquely identifies each record in a relational table?',
+    options: ['Foreign key', 'Candidate index only', 'Primary key', 'Composite attribute'],
+    correctAnswer: 2,
+  },
+  {
+    id: 13,
+    text: 'Which traversal of a binary search tree produces values in sorted order?',
+    options: ['Preorder', 'Inorder', 'Postorder', 'Level order'],
+    correctAnswer: 1,
+  },
+  {
+    id: 14,
+    text: 'Which HTTP status code indicates that a request was successful?',
+    options: ['301', '400', '200', '500'],
+    correctAnswer: 2,
+  },
+  {
+    id: 15,
+    text: 'What is the main purpose of an index in a database?',
+    options: ['Encrypt table data', 'Speed up data retrieval', 'Remove duplicate rows', 'Create a backup'],
+    correctAnswer: 1,
+  },
+]
